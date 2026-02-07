@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Virtual envs
+venv/
+.venv/
+ai-venv/
+
+# Data/artifacts
+/data/
+data/
+logs/
+runs/
+checkpoints/
+
+# Dataset outputs inside repo
+**/dataset/episodes/
+**/dataset/frames/
+**/dataset/manifests/
+**/dataset/_tmp/
+**/dataset/ffmpeg_failures/
+**/dataset/index.jsonl
+**/dataset/action_schema.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Misc
+*.log

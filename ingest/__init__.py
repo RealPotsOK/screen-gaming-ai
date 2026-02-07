@@ -1,0 +1,1 @@
+"""Ubuntu stream receiver package."""
